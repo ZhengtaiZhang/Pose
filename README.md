@@ -8,6 +8,8 @@ The paper has been accepted by the **AAAI 2027 Conference on Artificial Intellig
 
 Please stay tuned!
 
+## Citation
+
 If you find our work helpful, please consider citing:
 
 ```
